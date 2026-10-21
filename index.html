@@ -4,8 +4,9 @@
 <head>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mashood - Personal Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Mohammed Mashood, full stack developer building Flutter apps and Node.js APIs.">
+  <title>Mashood - Full Stack Developer</title>
 
   <!--
     - favicon
@@ -13,1035 +14,333 @@
   <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
 
   <!--
-    - custom css link
-  -->
-  <link rel="stylesheet" href="./assets/css/style.css">
-
-  <!--
     - google font link
   -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+  <!--
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
 </head>
 
 <body>
 
+  <div class="glow" aria-hidden="true"></div>
+
   <!--
-    - #MAIN
+    - #NAV
   -->
 
-  <main>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="#top" class="logo"><i>M</i>Mashood</a>
 
-    <!--
-      - #SIDEBAR
-    -->
-
-    <aside class="sidebar" data-sidebar>
-
-      <div class="sidebar-info">
-
-        <figure class="avatar-box">
-          <img src="./assets/images/my-avatar.png" alt="Richard hanrick" width="80">
-        </figure>
-
-        <div class="info-content">
-          <h1 class="name" title="Richard hanrick">Mohammed Mashood</h1>
-
-          <p class="title">Mobile Developer</p>
-        </div>
-
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Contacts</span>
-
-          <ion-icon name="chevron-down"></ion-icon>
-        </button>
-
-      </div>
-
-      <div class="sidebar-info_more">
-
-        <div class="separator"></div>
-
-        <ul class="contacts-list">
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Email</p>
-
-              <a href="mailto:mashoodp181@gmail.com" class="contact-link">mashoodp181@gmail.com</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Phone</p>
-
-              <a href="tel:+91 9207192919" class="contact-link">+91 9207192919</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Birthday</p>
-
-              <time datetime="13-01-2000">13-01-2000</time>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Location</p>
-
-              <address>Malappuram ,kerala ,India</address>
-            </div>
-
-          </li>
-
-        </ul>
-
-        <div class="separator"></div>
-
-        <ul class="social-list">
-
-          <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-facebook"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-twitter"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-instagram"></ion-icon>
-            </a>
-          </li>
-
-        </ul>
-
-      </div>
-
-    </aside>
-
-
-
-
-
-    <!--
-      - #main-content
-    -->
-
-    <div class="main-content">
-
-      <!--
-        - #NAVBAR
-      -->
-
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portfolio</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Blog</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
-          </li>
-
-        </ul>
-
+      <nav class="menu">
+        <a href="#top" class="on" data-nav-link>Home</a>
+        <a href="#work" data-nav-link>Work</a>
+        <a href="#experience" data-nav-link>Experience</a>
+        <a href="#contact" data-nav-link>Contact</a>
       </nav>
 
-
-
-
-
-      <!--
-        - #ABOUT
-      -->
-
-      <article class="about  active" data-page="about">
-
-        <header>
-          <h2 class="h2 article-title">About me</h2>
-        </header>
-
-        <section class="about-text">
-          <p>
-            Self-taught Flutter Developer over two and a half years of hands-on experience building cross-platform mobile applications for iOS and Android. Proficient in Dart and skilled at implementing effective UI/UX, state management, and API integration. Passionate about creating efficient, scalable, and user-centric applications. Known for quickly adapting to new technologies and delivering high-quality code.
-
-
-          </p>
-
-          <p>
-            Driven by curiosity and a passion for problem-solving, I continuously explore new Flutter features and industry trends to enhance my skills. I enjoy tackling complex challenges and am committed to writing clean, efficient code that delivers a seamless user experience.
-          </p>
-        </section>
-
-
-        <!--
-          - service
-        -->
-
-        <section class="service">
-
-          <h3 class="h3 service-title">What i'm doing</h3>
-
-          <ul class="service-list">
-
-            <!-- <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-design.svg
-                " alt="design icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Mobile Apps Developer</h4>
-
-                <p class="service-item-text">
-                  The most modern and high-quality design made at a professional level.
-                </p>
-              </div>
-
-            </li> -->
-
-            <!-- <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Web development</h4>
-
-                <p class="service-item-text">
-                  High-quality development of sites at the professional level.
-                </p>
-              </div>
-
-            </li> -->
-
-            <!-- <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-app.svg" alt="mobile app icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Mobile apps</h4>
-
-                <p class="service-item-text">
-                  Professional development of applications for iOS and Android.
-                </p>
-              </div>
-
-            </li> -->
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/flutter.png" alt="camera icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Flutter Developer</h4>
-
-                <p class="service-item-text">
-                  Develop and maintain cross-platform mobile applications using Flutter.
-                </p>
-              </div>
-
-            </li>
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icons8-node-js-48.png" alt="camera icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Node Js Developer</h4>
-
-                <p class="service-item-text">Develop and maintain backend services using Node.js, Express.js and MySQL technologies.
-                </p>
-              </div>
-
-            </li> 
-
-          </ul>
-
-        </section>
-
-
-        <!--
-          - testimonials
-        -->
-
-        <section class="testimonials">
-          <h3 class="h3 testimonials-title">Social Media</h3>
-        
-          <ul class="testimonials-list has-scrollbar">
-            <li class="testimonials-item">
-              <!-- LinkedIn Link -->
-              <a href="https://www.linkedin.com/in/mashood-pangat-296a6020b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer">
-                <div class="content-card" data-testimonials-item>
-                  <figure class="testimonials-avatar-box">
-                    <img src="./assets/images/pngwing.com.png" alt="Daniel lewis" width="60" data-testimonials-avatar>
-                  </figure>
-                  <h4 class="h4 testimonials-item-title" data-testimonials-title>LinkedIn</h4>
-                  <!-- LinkedIn URL in a single paragraph -->
-                  <p class="testimonials-item-link-text">LinkedIn Profile: https://www.linkedin.com/in/mashood-pangat-296a6020b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app</p>
-                </div>
-              </a>
-            </li>
-        
-            <li class="testimonials-item">
-              <!-- Instagram Link -->
-              <a href="https://www.instagram.com/mashood_pangat/profilecard/?igsh=YW5mczR5OWE0Y3Uy" target="_blank" rel="noopener noreferrer">
-                <div class="content-card" data-testimonials-item>
-                  <figure class="testimonials-avatar-box">
-                    <img src="./assets/images/pngwing.com (1).png" alt="Jessica miller" width="60" data-testimonials-avatar>
-                  </figure>
-                  <h4 class="h4 testimonials-item-title" data-testimonials-title>Instagram</h4>
-                  <!-- Instagram URL in a single paragraph -->
-                  <p class="testimonials-item-link-text">Instagram Profile: https://www.instagram.com/mashood_pangat/profilecard/?igsh=YW5mczR5OWE0Y3Uy</p>
-                </div>
-              </a>
-            </li>
-        
-            <li class="testimonials-item">
-              <!-- WhatsApp Link -->
-              <a href="https://wa.me/919207192919" target="_blank" rel="noopener noreferrer">
-                <div class="content-card" data-testimonials-item>
-                  <figure class="testimonials-avatar-box">
-                    <img src="./assets/images/pngwing.com (5).png" alt="Emily evans" width="70" data-testimonials-avatar>
-                  </figure>
-                  <h4 class="h4 testimonials-item-title" data-testimonials-title>WhatsApp</h4>
-                  <!-- WhatsApp Phone Number in a single paragraph -->
-                  <p class="testimonials-item-link-text">WhatsApp: +91 9207192919</p>
-                </div>
-              </a>
-            </li>
-          </ul>
-        </section>
-
-
-        <!--
-          - testimonials modal
-        -->
-
-        <div class="modal-container" data-modal-container>
-
-          <div class="overlay" data-overlay></div>
-
-          <section class="testimonials-modal">
-
-            <button class="modal-close-btn" data-modal-close-btn>
-              <ion-icon name="close-outline"></ion-icon>
-            </button>
-
-            <div class="modal-img-wrapper">
-              <figure class="modal-avatar-box">
-                <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="80" data-modal-img>
-              </figure>
-
-              <img src="./assets/images/icon-quote.svg" alt="quote icon">
-            </div>
-
-            <div class="modal-content">
-
-              <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
-
-              <time datetime="2021-06-14">14 June, 2021</time>
-
-              <div data-modal-text>
-                <p>
-                  Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                  lot of experience
-                  and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                  consectetur adipiscing
-                  elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                </p>
-              </div>
-
-            </div>
-
-          </section>
-
-        </div>
-
-
-        <!--
-          - clients
-        -->
-
-        <section class="clients">
-
-          <h3 class="h3 clients-title">SKILLS</h3>
-
-          <ul class="clients-list has-scrollbar">
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/FlutterMAIN.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/nodeJs.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="assets/images/icons8-mysql-240.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="assets/images/icons8-firebase-240.png" alt="client logo">
-              </a>
-            </li>
-
-            <!-- <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-5-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-6-color.png" alt="client logo">
-              </a>
-            </li> -->
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #RESUME
-      -->
-
-      <article class="resume" data-page="resume">
-
-        <header>
-          <h2 class="h2 article-title">Resume</h2>
-        </header>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Education</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">University of Calicut</h4>
-
-              <span>2019 — 2022</span>
-
-             <p class="timeline-text">
-  Completed a Bachelor of Electronics with Computer Science, gaining a strong foundation in hardware systems,
-  programming, and digital technologies. Developed practical knowledge through academic projects that combined
-  electronics and software to build innovative tech solutions.
-</p>
-
-
-            </li>
-
-            <li class="timeline-item">
-
-             <h4 class="h4 timeline-item-title">Higher Secondary Education</h4>
-<span>2017 — 2019</span>
-
-<p class="timeline-text">
-  Studied Biology Science with a strong focus on human anatomy, physiology, and environmental studies. 
-  Developed analytical and observational skills through laboratory experiments and research-based learning.
-</p>
-
-
-            </li>
-
-            <li class="timeline-item">
-
-             <h4 class="h4 timeline-item-title">High School Education</h4>
-<span>2015 — 2017</span>
-
-<p class="timeline-text">
-  Completed high school education with a strong academic foundation in mathematics, science, and general studies.
-  Built essential problem-solving and communication skills that laid the groundwork for higher education.
-</p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Experience</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-             <h4 class="h4 timeline-item-title">Full Stack Flutter Developer At TouchWorld Technology</h4>
-<span>Oct 2023 — Present</span>
-
-<p class="timeline-text">
-  Working as a Full Stack Flutter Developer, building scalable mobile and web applications using Flutter and Dart.
-  Responsible for designing responsive UIs, integrating RESTful APIs, managing backend services, and ensuring smooth
-  performance across Android and iOS platforms.
-</p>
-
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Flutter Developer At VoxPro LLC</h4>
-
-              <span>Dec 2022 —Oct 2023</span>
-
-              <p class="timeline-text">
-                Working as a Flutter Developer, building scalable mobile and web applications using Flutter and Dart.
-  Responsible for designing responsive UIs, integrating RESTful APIs, managing backend services, and ensuring smooth
-  performance across Android and iOS platforms.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Edapt(Intership)</h4>
-
-              <span>Jul 2022 — Dec 2022</span>
-
-              <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et
-                quas molestias
-                exceptur.
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="skill">
-
-          <h3 class="h3 skills-title">My skills</h3>
-
-          <ul class="skills-list content-card">
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Mobile Developer</h5>
-                <data value="80">90%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Desing</h5>
-                <data value="70">80%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 70%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Node Backend</h5>
-                <data value="90">65%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 90%;"></div>
-              </div>
-
-            </li>
-
-            <!-- <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">WordPress</h5>
-                <data value="50">50%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 50%;"></div>
-              </div>
-
-            </li> -->
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #PORTFOLIO
-      -->
-
-   <article class="portfolio" data-page="portfolio">
-
-  <header>
-    <h2 class="h2 article-title">Portfolio</h2>
+      <div class="nav-actions">
+        <a class="btn nav-cv" href="./assets/pdf/Mohammed-Mashood-CV.pdf" download>Resume ↓</a>
+        <a class="btn btn-light" href="#contact">Let's talk</a>
+      </div>
+    </div>
   </header>
 
-  <section class="projects">
 
-    <!-- Filter Buttons -->
-    <ul class="filter-list">
-      <li class="filter-item">
-        <button class="active" data-filter-btn>All</button>
-      </li>
-      <li class="filter-item">
-        <button data-filter-btn>Mobile applications</button>
-      </li>
-    </ul>
+  <main class="wrap" id="top">
 
-    <!-- Dropdown Filter -->
-    <div class="filter-select-box">
-      <button class="filter-select" data-select>
-        <div class="select-value" data-selecct-value>Select category</div>
-        <div class="select-icon">
-          <ion-icon name="chevron-down"></ion-icon>
+    <!--
+      - #BENTO
+    -->
+
+    <div class="bento">
+
+      <div class="tile t-intro">
+        <div class="who">
+          <span class="photo"><img src="./assets/images/profile.jpg" alt="Mohammed Mashood"></span>
+          <div><b>Mohammed Mashood</b><span>Full Stack Mobile Developer</span></div>
         </div>
-      </button>
 
-      <ul class="select-list">
-        <li class="select-item"><button data-select-item>All</button></li>
-        <li class="select-item"><button data-select-item>Mobile applications</button></li>
-      </ul>
-    </div>
+        <div>
+          <h1>I build full stack products, <span class="serif">from app to API.</span></h1>
+          <p class="lede">
+            Flutter apps for Android and iOS on the front, Node.js, Express and MySQL on the back.
+            I've shipped ERP, CRM, GPS tracking and food delivery apps used by real businesses, and I publish open-source Flutter packages on pub.dev.
+          </p>
+        </div>
 
-    <!-- Project List -->
-    <ul class="project-list">
-
-      <!-- ✅ Your custom project with PDF view -->
-     <li class="project-item active" data-filter-item data-category="mobile applications">
-  <a href="./assets/pdf/HastenWay-CRM-Sales.pdf" target="_blank">
-
-    <figure class="project-img">
-      <div class="project-item-icon-box">
-        <ion-icon name="eye-outline"></ion-icon>
+        <div class="cta">
+          <a class="btn btn-light" href="#work">View my work →</a>
+          <a class="btn" href="./assets/pdf/Mohammed-Mashood-CV.pdf" download>Download CV ↓</a>
+        </div>
       </div>
-      <img src="./assets/images/portfoli/4.jpg" alt="HastenWay-CRM-Sales" loading="lazy">
-    </figure>
 
-    <h3 class="project-title">HastenWay-CRM-Sales</h3>
-    <p class="project-category">Mobile applications</p>
-
-  </a>
-</li>
-
-
-      <!-- Existing mobile app: Brawlhalla -->
-      <li class="project-item active" data-filter-item data-category="mobile applications">
-        <a href="./assets/pdf/CashTrak_CRM.pdf">
-          <figure class="project-img">
-            <div class="project-item-icon-box">
-              <ion-icon name="eye-outline"></ion-icon>
-            </div>
-            <img src="assets/images/portfoli/crm_cashTrack.jpg" alt="CashTrak" loading="lazy">
-          </figure>
-
-          <h3 class="project-title">CashTrak</h3>
-          <p class="project-category">Mobile applications</p>
-        </a>
-      </li>
-
-      <!-- Existing mobile app: Task Manager -->
-      <li class="project-item active" data-filter-item data-category="mobile applications">
-        <a href="./assets/pdf/TouchTrack.pdf">
-          <figure class="project-img">
-            <div class="project-item-icon-box">
-              <ion-icon name="eye-outline"></ion-icon>
-            </div>
-            <img src="./assets/images/portfoli/TouchTrackDash.jpg" alt="TouchTrack" loading="lazy">
-          </figure>
-
-          <h3 class="project-title">TouchTrack</h3>
-          <p class="project-category">Mobile applications</p>
-        </a>
-      </li>
-
-      <li class="project-item active" data-filter-item data-category="mobile applications">
-        <a href="./assets/pdf/RoboChat-AI_Chat.pdf">
-          <figure class="project-img">
-            <div class="project-item-icon-box">
-              <ion-icon name="eye-outline"></ion-icon>
-            </div>
-            <img src="./assets/images/portfoli/RoboChat-ai.jpeg" alt="RoboChat-AI Chat" loading="lazy">
-          </figure>
-
-          <h3 class="project-title">RoboChat-AI Chat</h3>
-          <p class="project-category">Mobile applications</p>
-        </a>
-      </li>
-
-       <li class="project-item active" data-filter-item data-category="mobile applications">
-        <a href="./assets/pdf/Cheff-Connect.pdf">
-          <figure class="project-img">
-            <div class="project-item-icon-box">
-              <ion-icon name="eye-outline"></ion-icon>
-            </div>
-            <img src="./assets/images/portfoli/Dash-Cheff-connect.jpg" alt="CheffConnect-Waiter-APP" loading="lazy">
-          </figure>
-
-          <h3 class="project-title">CheffConnect-Waiter-APP</h3>
-          <p class="project-category">Mobile applications</p>
-        </a>
-      </li>
-
-    </ul>
-
-  </section>
-
-</article>
-
-
-
-
-
-
-
-      <!--
-        - #BLOG
-      -->
-
-      <article class="blog" data-page="blog">
-
-        <header>
-          <h2 class="h2 article-title">Blog</h2>
-        </header>
-
-        <section class="blog-posts">
-
-          <ul class="blog-posts-list">
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-1.jpg" alt="Design conferences in 2022" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design conferences in 2022</h3>
-
-                  <p class="blog-text">
-                    Veritatis et quasi architecto beatae vitae dicta sunt, explicabo.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-2.jpg" alt="Best fonts every designer" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Best fonts every designer</h3>
-
-                  <p class="blog-text">
-                    Sed ut perspiciatis, nam libero tempore, cum soluta nobis est eligendi.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-3.jpg" alt="Design digest #80" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design digest #80</h3>
-
-                  <p class="blog-text">
-                    Excepteur sint occaecat cupidatat no proident, quis nostrum exercitationem ullam corporis suscipit.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-4.jpg" alt="UI interactions of the week" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">UI interactions of the week</h3>
-
-                  <p class="blog-text">
-                    Enim ad minim veniam, consectetur adipiscing elit, quis nostrud exercitation ullamco laboris nisi.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-5.jpg" alt="The forgotten art of spacing" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">The forgotten art of spacing</h3>
-
-                  <p class="blog-text">
-                    Maxime placeat, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-6.jpg" alt="Design digest #79" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design digest #79</h3>
-
-                  <p class="blog-text">
-                    Optio cumque nihil impedit uo minus quod maxime placeat, velit esse cillum.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #CONTACT
-      -->
-
-      <article class="contact" data-page="contact">
-
-        <header>
-          <h2 class="h2 article-title">Contact</h2>
-        </header>
-
-        <section class="mapbox" data-mapbox>
-          <figure>
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d199666.5651251294!2d-121.58334177520186!3d38.56165006739519!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x809ac672b28397f9%3A0x921f6aaa74197fdb!2sSacramento%2C%20CA%2C%20USA!5e0!3m2!1sen!2sbd!4v1647608789441!5m2!1sen!2sbd"
-              width="400" height="300" loading="lazy"></iframe>
-          </figure>
-        </section>
-
-        <section class="contact-form">
-
-          <h3 class="h3 form-title">Contact Form</h3>
-
-          <form action="#" class="form" data-form>
-
-            <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
-
-              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
-            </div>
-
-            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
-
-            <button class="form-btn" type="submit" disabled data-form-btn>
-              <ion-icon name="paper-plane"></ion-icon>
-              <span>Send Message</span>
-            </button>
-
-          </form>
-
-        </section>
-
-      </article>
+      <div class="tile t-status">
+        <span class="avail"><span class="pulse"></span>Available for work</span>
+        <h3>Open to full-time roles and <span class="serif">freelance projects.</span></h3>
+      </div>
+
+      <div class="tile t-stat t-years">
+        <div class="years" aria-hidden="true">
+          <span>22</span><span>23</span><span>24</span><span>25</span><span class="cur">26</span>
+        </div>
+        <div><b>4<sup>+</sup></b><p>Years of experience</p></div>
+      </div>
+
+      <div class="tile t-stat t-apps">
+        <div class="icon-stack" aria-hidden="true">
+          <img src="./assets/images/portfoli/store/leffah-icon.jpg" alt="">
+          <img src="./assets/images/portfoli/store/oper-accounting.png" alt="">
+          <img src="./assets/images/portfoli/store/oper-crm.png" alt="">
+          <span>+17</span>
+        </div>
+        <div><b>20<sup>+</sup></b><p>Apps developed</p></div>
+      </div>
+
+      <div class="tile t-stack">
+        <span class="label">The stack</span>
+        <div class="layers">
+          <div class="layer"><span class="label">Mobile</span><div><span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">BLoC</span><span class="chip">GetX</span><span class="chip">Clean Architecture</span><span class="chip">Android</span><span class="chip">iOS</span></div></div>
+          <div class="layer"><span class="label">Backend</span><div><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">REST APIs</span><span class="chip">Firebase Cloud Messaging</span><span class="chip">Razorpay</span></div></div>
+          <div class="layer"><span class="label">Data</span><div><span class="chip">MySQL</span><span class="chip">SQLite</span><span class="chip">Hive</span><span class="chip">Firebase</span></div></div>
+        </div>
+      </div>
 
     </div>
+
+
+    <!--
+      - #MARQUEE
+    -->
+
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <span>Flutter</span><span>Dart</span><span>Node.js</span><span>Express.js</span><span>MySQL</span><span>Firebase</span><span>REST APIs</span><span>Android</span><span>iOS</span>
+        <span>Flutter</span><span>Dart</span><span>Node.js</span><span>Express.js</span><span>MySQL</span><span>Firebase</span><span>REST APIs</span><span>Android</span><span>iOS</span>
+      </div>
+    </div>
+
+
+    <!--
+      - #WORK
+    -->
+
+    <section class="sec" id="work">
+
+      <div class="sec-head">
+        <div><span class="label">Selected work · 2022 – 2026</span><h2>Things I've <span class="serif">built</span></h2></div>
+        <p>Each one shipped end to end: the Flutter app, the API behind it and the database.</p>
+      </div>
+
+      <div class="work">
+
+        <a class="tile proj wide full" href="https://play.google.com/store/apps/developer?id=Operforce+AI" target="_blank" rel="noopener" style="--hue: linear-gradient(160deg, #1D2A6B, #0F1116)">
+          <div class="stage stage-fan">
+            <div class="device side left"><img src="./assets/images/portfoli/store/oper-sales-shot.png" alt="OperforceAI Sales orders screen" loading="lazy"></div>
+            <div class="device center"><img src="./assets/images/portfoli/store/oper-accounting-shot.png" alt="OperforceAI Accounting dashboard" loading="lazy"></div>
+            <div class="device side right"><img src="./assets/images/portfoli/store/oper-branch-shot.png" alt="OperforceAI Branch operations screen" loading="lazy"></div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-top"><h3>OperforceAI ERP</h3><span class="go">→</span></div>
+            <p>Led development of an ERP suite of six connected apps (accounting, sales, HR, branch operations, support and CRM) with AI-driven workflow automation.</p>
+            <div class="app-icons">
+              <img src="./assets/images/portfoli/store/oper-accounting.png" alt="Accounting" title="Accounting">
+              <img src="./assets/images/portfoli/store/oper-sales.png" alt="Sales" title="Sales">
+              <img src="./assets/images/portfoli/store/oper-hr.png" alt="HR" title="HR">
+              <img src="./assets/images/portfoli/store/oper-branch.png" alt="Branch" title="Branch">
+              <img src="./assets/images/portfoli/store/oper-support.png" alt="Support" title="Support">
+              <img src="./assets/images/portfoli/store/oper-crm.png" alt="CRM" title="CRM">
+            </div>
+            <div class="tags"><span>Flutter</span><span>BLoC</span><span>Clean Architecture</span><span>Firebase</span><span>AI</span></div>
+          </div>
+        </a>
+
+        <a class="tile proj wide" href="https://apps.apple.com/in/app/leffah-ksa-order-online/id6759317764" target="_blank" rel="noopener" style="--hue: linear-gradient(160deg, #8A1212, #0F1116)">
+          <div class="stage stage-fan">
+            <div class="device side left"><img src="./assets/images/portfoli/store/leffah-menu.jpg" alt="Leffah KSA grilled chicken menu" loading="lazy"></div>
+            <div class="device center"><img src="./assets/images/portfoli/store/leffah-home.jpg" alt="Leffah KSA home screen with categories" loading="lazy"></div>
+            <div class="device side right"><img src="./assets/images/portfoli/store/leffah-arabic.jpg" alt="Leffah KSA home screen in Arabic" loading="lazy"></div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-top"><h3><img class="app-icon" src="./assets/images/portfoli/store/leffah-icon.jpg" alt="">Leffah KSA</h3><span class="go">→</span></div>
+            <p>Food ordering and delivery app for customers across Saudi Arabia, with full Arabic and English support and live order updates.</p>
+            <div class="tags"><span>Flutter</span><span>GetX</span><span>Arabic / English RTL</span><span>Push notifications</span></div>
+          </div>
+        </a>
+
+        <a class="tile proj wide" href="./assets/pdf/Leffah-Rider.pdf" target="_blank" rel="noopener" style="--hue: linear-gradient(160deg, #6B0F0F, #0F1116)">
+          <div class="stage stage-fan">
+            <div class="device side left"><img src="./assets/images/portfoli/store/rider-menu.jpg" alt="Leffah Rider side menu with language and dark mode" loading="lazy"></div>
+            <div class="device center"><img src="./assets/images/portfoli/store/rider-orders.jpg" alt="Leffah Rider active order with preparing status" loading="lazy"></div>
+            <div class="device side right"><img src="./assets/images/portfoli/store/rider-completed.jpg" alt="Leffah Rider completed orders summary" loading="lazy"></div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-top"><h3><img class="app-icon" src="./assets/images/portfoli/store/leffah-icon.jpg" alt="">Leffah Rider</h3><span class="go">→</span></div>
+            <p>Delivery partner app for Leffah riders: accept new orders, track preparing and ready status, contact customers, and review daily completed orders with on-time stats.</p>
+            <div class="tags"><span>Flutter</span><span>OTP login</span><span>Push notifications</span><span>Dark mode</span><span>Arabic / English</span></div>
+          </div>
+        </a>
+
+        <a class="tile proj wide" href="./assets/pdf/HastenWay-CRM-Sales.pdf" target="_blank" rel="noopener" style="--hue: linear-gradient(160deg, #1B2C5E, #0F1116)">
+          <div class="stage"><div class="device"><img src="./assets/images/portfoli/4.jpg" alt="HastenWay CRM app screen" loading="lazy"></div></div>
+          <div class="proj-body">
+            <div class="proj-top"><h3>HastenWay Sales CRM</h3><span class="go">→</span></div>
+            <p>CRM covering leads, contacts, companies, enquiries, quotations and sales, with real-time analytics charts.</p>
+            <div class="tags"><span>Flutter</span><span>BLoC</span><span>Charts</span></div>
+          </div>
+        </a>
+
+        <a class="tile proj wide" href="./assets/pdf/CashTrak_CRM.pdf" target="_blank" rel="noopener" style="--hue: linear-gradient(160deg, #0E3B33, #0F1116)">
+          <div class="stage"><div class="device"><img src="./assets/images/portfoli/crm_cashTrack.jpg" alt="CashTrak app screen" loading="lazy"></div></div>
+          <div class="proj-body">
+            <div class="proj-top"><h3>CashTrak</h3><span class="go">→</span></div>
+            <p>Collections and cash-flow CRM for field agents.</p>
+            <div class="tags"><span>Flutter</span><span>REST API</span></div>
+          </div>
+        </a>
+
+        <a class="tile proj" href="./assets/pdf/TouchTrack.pdf" target="_blank" rel="noopener" style="--hue: linear-gradient(160deg, #3A2457, #0F1116)">
+          <div class="stage"><div class="device"><img src="./assets/images/portfoli/TouchTrackDash.jpg" alt="TouchTrack app screen" loading="lazy"></div></div>
+          <div class="proj-body">
+            <div class="proj-top"><h3>Touch Track GPS</h3><span class="go">→</span></div>
+            <p>Real-time GPS tracking with animated map markers.</p>
+            <div class="tags"><span>Flutter</span><span>GetX</span><span>Google Maps</span></div>
+          </div>
+        </a>
+
+        <a class="tile proj" href="./assets/pdf/RoboChat-AI_Chat.pdf" target="_blank" rel="noopener" style="--hue: linear-gradient(160deg, #0D3550, #0F1116)">
+          <div class="stage"><div class="device"><img src="./assets/images/portfoli/RoboChat-ai.jpeg" alt="RoboChat AI app screen" loading="lazy"></div></div>
+          <div class="proj-body">
+            <div class="proj-top"><h3>RoboChat AI</h3><span class="go">→</span></div>
+            <p>AI chat assistant app.</p>
+            <div class="tags"><span>Flutter</span><span>AI API</span></div>
+          </div>
+        </a>
+
+        <a class="tile proj" href="./assets/pdf/Cheff-Connect.pdf" target="_blank" rel="noopener" style="--hue: linear-gradient(160deg, #4A2A17, #0F1116)">
+          <div class="stage"><div class="device"><img src="./assets/images/portfoli/Dash-Cheff-connect.jpg" alt="CheffConnect waiter app screen" loading="lazy"></div></div>
+          <div class="proj-body">
+            <div class="proj-top"><h3>CheffConnect</h3><span class="go">→</span></div>
+            <p>Restaurant waiter app built solo from scratch.</p>
+            <div class="tags"><span>Flutter</span><span>REST API</span></div>
+          </div>
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!--
+      - #EXPERIENCE
+    -->
+
+    <section class="sec" id="experience">
+
+      <div class="sec-head">
+        <div><span class="label">Experience</span><h2>Where I've <span class="serif">worked</span></h2></div>
+        <a class="btn btn-light" href="./assets/pdf/Mohammed-Mashood-CV.pdf" download>Download CV ↓</a>
+      </div>
+
+      <div class="xp">
+
+        <div class="tile">
+          <div class="row">
+            <h3>Full Stack Mobile Developer</h3><time>Oct 2025 – Sep 2026</time>
+            <span class="org">Operforce AI · Pune</span>
+            <p>Led development of multiple ERP apps with BLoC and clean architecture, built AI-driven workflow features, and engineered API and Firebase integrations for real-time data.</p>
+          </div>
+          <div class="row">
+            <h3>Full Stack Flutter Developer</h3><time>Nov 2023 – Oct 2025</time>
+            <span class="org">TouchWorld Technology · Infopark, Ernakulam</span>
+            <p>Built Flutter apps with MVC and MVVM, GetX and BLoC, plus RESTful APIs in Node.js, Express and MySQL. Added Firebase push notifications, animated Google Maps, ML Kit and Razorpay payments. Delivered the Dubai Duty-Free Logbook, Touch Track GPS and HastenWay apps.</p>
+          </div>
+          <div class="row">
+            <h3>Flutter Developer</h3><time>Jan 2023 – Nov 2023</time>
+            <span class="org">VoxPro Technologies</span>
+            <p>Built a complete restaurant waiter app on my own from scratch, including UI, navigation and REST API integration.</p>
+          </div>
+          <div class="row">
+            <h3>Flutter Developer (Intern)</h3><time>Aug 2022 – Jan 2023</time>
+            <span class="org">Edapt</span>
+            <p>Built responsive UI components and added Firebase and Google sign-in, improving user retention by 25%.</p>
+          </div>
+        </div>
+
+        <div class="tile">
+          <div class="row">
+            <h3>Open source</h3><time>pub.dev</time>
+            <span class="org">Published Flutter packages</span>
+            <p>Reusable UI components for Flutter developers. I also contribute on GitHub and write technical blogs on Medium.</p>
+            <div class="pkgs">
+              <a href="https://pub.dev/packages/notch_bottom_navigation" target="_blank" rel="noopener">notch_bottom_navigation ↗</a>
+              <a href="https://pub.dev/packages/searchable_dropdown_plus" target="_blank" rel="noopener">searchable_dropdown_plus ↗</a>
+            </div>
+          </div>
+          <div class="row">
+            <h3>Dubai Duty-Free Logbook</h3><time>TouchWorld</time>
+            <span class="org">Inventory and sales logbook</span>
+            <p>Tracks stock, sales and stock movements across multiple locations, with opening and closing balances and detailed reports.</p>
+          </div>
+          <div class="row">
+            <h3>B.Sc. Electronics with Computer Science</h3><time>Education</time>
+            <span class="org">University of Calicut, Malappuram</span>
+          </div>
+          <div class="row">
+            <h3>Languages</h3><time>Spoken</time>
+            <p>English, Arabic, Hindi</p>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!--
+      - #CONTACT
+    -->
+
+    <section class="sec" id="contact">
+      <div class="tile contact">
+        <span class="label">Contact</span>
+        <h2>Got an idea?<br><span class="serif">Let's build it.</span></h2>
+        <p class="sub">Tell me about your app, your API or your whole product. I usually reply within a day.</p>
+
+        <div class="mail">
+          <span data-mail>mashoodp181@gmail.com</span>
+          <button class="btn btn-light" data-copy-mail>Copy email</button>
+        </div>
+
+        <div class="socials">
+          <a class="btn" href="./assets/pdf/Mohammed-Mashood-CV.pdf" download>Resume ↓</a>
+          <a class="btn" href="mailto:mashoodp181@gmail.com">Email ↗</a>
+          <a class="btn" href="https://www.linkedin.com/in/mashood-pangat-296a6020b" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn" href="https://wa.me/919207192919" target="_blank" rel="noopener">WhatsApp ↗</a>
+          <a class="btn" href="https://www.instagram.com/mashood_pangat/" target="_blank" rel="noopener">Instagram ↗</a>
+        </div>
+      </div>
+    </section>
 
   </main>
 
 
-
-
+  <footer class="wrap">
+    <span>© 2026 Mohammed Mashood</span>
+    <a href="tel:+919207192919">+91 92071 92919 · Malappuram, Kerala</a>
+  </footer>
 
 
   <!--
     - custom js link
   -->
   <script src="./assets/js/script.js"></script>
-
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
 
 </body>
 
