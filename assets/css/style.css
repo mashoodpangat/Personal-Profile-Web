@@ -333,7 +333,17 @@ footer { padding-block: 28px 44px; display: flex; justify-content: space-between
   .t-stat { grid-column: span 6; }
   .proj, .proj.wide { grid-column: span 6; }
   .tile { padding: 22px; }
+  .tile.proj { padding: 0; }
+  .xp > .tile { padding: 4px 20px; }
   .t-intro { padding: 24px; }
+  .row { grid-template-columns: 1fr; gap: 4px; }
+  .row time { order: -1; }
+  .stage { height: 260px; }
+  .proj.full .stage { height: 290px; }
+  .proj.wide .stage-fan .device.center, .proj.wide.full .stage-fan .device.center { width: 138px; height: 255px; }
+  .proj.wide .stage-fan .device.side, .proj.wide.full .stage-fan .device.side { width: 112px; height: 205px; }
+  .mail { flex-direction: column; border-radius: 22px; padding: 16px; }
+  .mail span { text-align: center; }
   .photo { width: 68px; height: 68px; }
   .layer { grid-template-columns: 1fr; gap: 6px; }
   .nav .btn-light { display: none; }
@@ -344,3 +354,7 @@ footer { padding-block: 28px 44px; display: flex; justify-content: space-between
   html { scroll-behavior: auto; }
   .tile, .track, .pulse { animation: none; }
 }
+
+/* landscape camera screenshot (AI CCTV project) */
+.proj.wide .device.cam-shot { width: 380px; max-width: 86%; height: 238px; border-radius: 14px 14px 0 0; }
+.device.cam-shot img { object-fit: cover; object-position: left top; border-radius: 9px 9px 0 0; }
